@@ -1,0 +1,8 @@
+streamlit
+fastapi
+uvicorn
+langchain
+pypdf
+requests
+python-multipart
+langchain-community 
